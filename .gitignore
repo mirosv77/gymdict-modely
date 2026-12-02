@@ -1,0 +1,9 @@
+# Tajomstvá – nikdy do repa (kontrola 2. 12. 2026)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
